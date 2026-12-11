@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/app_icon.png" alt="Jurassic Weather Isla Nublar App Icon" width="136" />
+</p>
+
 # Jurassic Weather
 
 **Jurassic Weather** is a native Android 3D volumetric Doppler weather radar visualizer built for the **Samsung Galaxy Z Fold 8** (and Android devices supporting OpenGL ES 3.0+), combining the retro Silicon Graphics (SGI IRIX) storm-tracking aesthetic from *Jurassic Park* (1993) with modern physically-lit 3D volumetric cloud raymarching over **Berlin (`BER`)**, **Zurich (`ZRH`)**, or your **live `GPS` position**.

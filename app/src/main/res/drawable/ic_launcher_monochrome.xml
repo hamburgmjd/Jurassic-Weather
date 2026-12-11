@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Storm cloud anvil silhouette -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,44 C33.5,44 30,40.8 30,36.8 C30,33.2 32.8,30.2 36.4,29.8 C37.8,25.2 42.2,22 47.4,22 C51.6,22 55.3,24.1 57.3,27.3 C58.6,26.8 60,26.5 61.5,26.5 C66.2,26.5 70,30.1 70.2,34.6 C73.5,35.4 76,38.3 76,41.8 C76,45.8 72.6,49 68.4,49 L38,49 Z" />
+    <!-- Swirling tornado funnel -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M47,49 L60,49 L56.2,59 L54.8,65 L51.5,65 L50.4,58.5 Z" />
+    <!-- Isometric Isla Nublar silhouette outline -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:pathData="M33,62 L44,55 L58,56 L66,53 L75,60 L72,69 L62,72 L55,83 L48,80 L43,71 L32,66 Z" />
+</vector>
